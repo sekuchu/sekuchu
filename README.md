@@ -1,8 +1,11 @@
-<div align="center">
 
-<img src="./assets/hero.gif" width="100%" alt="Animated editorial illustration of European city architecture at dusk, with Branko Sekulovic and his software and systems engineering focus." />
+<table width="100%">
+  <tr>
+    <td width="100%" valign="top"><img src="./assets/hero.gif" width="100%" alt="Animated editorial illustration of European city architecture at dusk, with Branko Sekulovic and his software and systems engineering focus." />
+    </td>
+  </tr>
+</table>
 
-</div>
 
 <table width="100%">
   <tr>
