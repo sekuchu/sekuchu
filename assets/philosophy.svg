@@ -1,22 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="920" height="250" viewBox="0 0 920 250" role="img" aria-labelledby="title desc">
-<title id="title">The philosophy — use every tool at my disposal</title>
+<title id="title">The philosophy -> use every tool at my disposal</title>
 <desc id="desc">A statement about embracing AI and every available tool to create and innovate.</desc>
-<defs><style>
-.bg{fill:#0d1117}.card{fill:#0d1117;stroke:#30363d;stroke-width:1.2}
-.meta{font:11px 'DejaVu Sans Mono',monospace;letter-spacing:2px;fill:#9da7b3}
-.statement{font:600 18px 'DejaVu Sans',Arial,sans-serif;fill:#e6edf3}
-.note{font:11px 'DejaVu Sans Mono',monospace;letter-spacing:1px;fill:#9aa889}
-</style></defs>
+
+<defs>
+  <style>
+    .bg{fill:#0d1117}
+    .card{fill:#0d1117;stroke:#30363d;stroke-width:1.2}
+    .meta{font:11.5px 'DejaVu Sans Mono',monospace;letter-spacing:2px;fill:#9da7b3}
+    .statement{font:14px 'DejaVu Sans',Arial,sans-serif;fill:#e6edf3}
+    .note{font:11px 'DejaVu Sans Mono',monospace;letter-spacing:1px;fill:#9aa889}
+  </style>
+</defs>
+
 <rect class="bg" width="920" height="250" rx="7"/>
 <rect class="card" x="12" y="12" width="896" height="226" rx="4"/>
+
 <text class="meta" x="36" y="43">00 / WORKING PHILOSOPHY</text>
 <text class="meta" x="884" y="43" text-anchor="end">NO APOLOGIES</text>
+
 <path d="M36 56H884" stroke="#21262d"/>
-<text class="statement" x="36" y="91">“I've held back from using AI out of concern for how others might</text>
+
+<text class="statement" x="36" y="91">I've held back from using AI out of concern for how others might</text>
 <text class="statement" x="36" y="119">perceive or devalue my work. That ends here. I'll use every tool at</text>
 <text class="statement" x="36" y="147">my disposal to create and innovate. If you oppose the use of AI,</text>
-<text class="statement" x="36" y="175">this profile isn't for you.”</text>
+<text class="statement" x="36" y="175">this profile isn't for you.</text>
+
 <path d="M36 204H884" stroke="#30363d" stroke-width="2"/>
 <path d="M36 204H206" stroke="#c77d55" stroke-width="2"/>
+
 <text class="note" x="36" y="224">TOOLS EXPAND WHAT I CAN BUILD. THEY DO NOT DEFINE WHAT I CAN LEARN.</text>
 </svg>
