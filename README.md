@@ -10,9 +10,11 @@
 
 </div>
 
-<div align="center">
-  <img src="./assets/philosophy.svg" width="100%" alt="My philosophy on AI and using every available tool to create and innovate." />
-</div>
+<table width="100%">
+  <div align="center">
+    <img src="./assets/philosophy.svg" width="100%" alt="My philosophy on AI and using every available tool to create and innovate." />
+  </div>
+</table>
 
 <table width="100%">
   <tr>
