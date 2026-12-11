@@ -37,7 +37,7 @@
   <img src="./assets/statistics.svg" width="404" alt="07 / Statistics" />
 </div>
 
-<p align="center">I PRIDE MYSELF IN ALWAYS TAKING THE ENGINEERING APPROACH ( probably ).</p>
+<p align="center">I use the tools. I learn what I need. I build what interests me.</p>
 
 <p align="center">
   <a href="https://github.com/sekuchu"><img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub profile" /></a>
