@@ -5,9 +5,9 @@
 </div>
 
 <table width="100%">
-  <div align="center">
-    <img src="./assets/philosophy.svg" width="100%" alt="My philosophy on AI and using every available tool to create and innovate." />
-  </div>
+  <tr>
+    <td width="100%" valign="top"><img src="./assets/philosophy.svg" width="100%" alt="My philosophy on AI and using every available tool to create and innovate." /></td>
+  </tr>
 </table>
 
 <table width="100%">
