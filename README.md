@@ -35,8 +35,6 @@
 
 <div align="center">
   <img src="./assets/statistics.svg" width="404" alt="07 / Statistics" />
-
-  <a href="https://github.com/sekuchu/sekuchu/actions"><img src="https://img.shields.io/badge/Contribution_Graph-Workflow-0d1117?style=flat-square&logo=githubactions&logoColor=9aa889" alt="Contribution graph workflow" /></a>
 </div>
 
 <p align="center">I PRIDE MYSELF IN ALWAYS TAKING THE ENGINEERING APPROACH ( probably ).</p>
