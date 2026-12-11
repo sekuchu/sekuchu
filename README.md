@@ -2,12 +2,6 @@
 
 <img src="./assets/hero.gif" width="100%" alt="Animated editorial illustration of European city architecture at dusk, with Branko Sekulovic and his software and systems engineering focus." />
 
-<p>
-  <a href="https://github.com/sekuchu"><img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub profile" /></a>
-  <a href="https://github.com/sekuchu?tab=repositories"><img src="https://img.shields.io/badge/Selected_Work-Explore-0d1117?style=flat-square&logo=github&logoColor=9aa889" alt="Explore repositories" /></a>
-  <a href="https://ocistimo-novi-sad.github.io/"><img src="https://img.shields.io/badge/Community_Project-Ocistimo_Novi_Sad-0d1117?style=flat-square&logo=githubpages&logoColor=c77d55" alt="Ocistimo Novi Sad community project" /></a>
-</p>
-
 </div>
 
 <table width="100%">
@@ -46,6 +40,12 @@
 </div>
 
 <p align="center">I PRIDE MYSELF IN ALWAYS TAKING THE ENGINEERING APPROACH ( probably ).</p>
+
+<p align="center">
+  <a href="https://github.com/sekuchu"><img src="https://img.shields.io/badge/GitHub-Profile-0d1117?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub profile" /></a>
+  <a href="https://github.com/sekuchu?tab=repositories"><img src="https://img.shields.io/badge/Selected_Work-Explore-0d1117?style=flat-square&logo=github&logoColor=9aa889" alt="Explore repositories" /></a>
+  <a href="https://ocistimo-novi-sad.github.io/"><img src="https://img.shields.io/badge/Community_Project-Ocistimo_Novi_Sad-0d1117?style=flat-square&logo=githubpages&logoColor=c77d55" alt="Ocistimo Novi Sad community project" /></a>
+</p>
 
 <div align="center">
   <sub>BRANKO SEKULOVIC · SOFTWARE / SYSTEMS / HARDWARE</sub>
